@@ -15,7 +15,7 @@ Estudante de **Análise e Desenvolvimento de Sistemas na FIAP**, construindo min
 
 ### Projetos em Destaque
 
-🔹 **[EC Control V2](https://github.com/gabrielmoura-dev/Export_Control_V2)** — Evolução com NestJS + Next.js + Docker + testes automatizados + CI/CD
+🔹 **[Dymra](https://github.com/gabrielmoura-dev/app-dymra)** — App pessoal para academia, sem uso comercial
 
 ### Minhas Skills
 
