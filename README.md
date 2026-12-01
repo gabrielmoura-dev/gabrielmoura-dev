@@ -6,8 +6,8 @@
 </div>
 <br>
 
-- 👨‍💻 Desenvolvedor Fullstack em transição de carreira
-- ⚙️ Construindo projetos fullstack com NestJS, Next.js e testes automatizados
+- 👨‍💻 Estagiário de Engenharia de Software na MB Advocacia
+- ⚙️ Construindo projetos fullstack com NestJS, Next.js, testes automatizados e muita IA
 - 🧪 Praticando testes com Jest e Supertest, Docker e CI/CD com GitHub Actions
 - 📖 Estudante de Análise e Desenvolvimento de Sistemas - FIAP
 
